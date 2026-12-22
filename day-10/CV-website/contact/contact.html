@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <link rel="short icon" type="image/jpeg" href="image/indexfavicon.jpeg">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+    <!-- CONTACT PAGE -->
+    <header id="main-title">
+        <nav>
+             <ul>
+                <li> <a href="../index.html" target="_self"> Home </a></li>
+                <li><a href="../skills.html" target="_self"> Skills </a></li>
+                <li><a href="contact.html" target="_self">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <hr>
+    <main> 
+        <section>
+        <h1> CONTACT ME</h1>
+        <p>Let's connect, share ideas, and explore opportunities</p>
+        </section>
+        <hr>
+        <section segment="class">
+            <h2> CONTACT INFORMATION </h2>
+            <p>Here are my contact details:</p>
+            <table border="1">
+                <thead>
+                    <tr> 
+                        <th>Contact Details</th>
+                        <th>Information</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Full name</td>
+                        <td>Fuwad Busari</td>
+                    </tr>
+                    <tr>
+                        <td>Email Address</td>
+                        <td>fuadcypher23@gmail.com</td>
+                    </tr>
+                    <tr>
+                        <td>Phone Number</td>
+                        <td>+234 9049 768 719</td>
+                    </tr>
+                    <tr>
+                        <td>Location</td>
+                        <td>Nigeria</td>
+                    </tr>
+                    <tr>
+                        <td>Github</td>
+                        <td>@codebycypher</td>
+                    </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2"> Let's connect and build together</td>
+                    </tr>
+                </tfoot>
+            </table>
+            <p> I am always interested in connecting with creative individuals, technology enthusiasts, developers,
+                and anyone passionate about innovation. Whether you have a project in mind, want to collaborate, or simply wish to share ideas, feel free to reach out.</p>
+        </section>
+        <hr>
+        <section class="segment"> 
+            <h3>SEND ME A MESSAGE </h3>
+            <form action="/submit" method="post">
+                <fieldset><legend>Personal Info</legend>
+                <p>
+                <label for="fullname">Fullname</label><br>
+                <input type="text" id="fullname" name="fullname" required placeholder="John Doe">
+                </p>
+                <p>
+                <label for="email">Email</label><br>
+                <input type="email" id="email" name="email" required placeholder="johndoe234@gmail.com">
+                </p>
+                <p>
+                <label for="Phone"> Phone Number</label><br>
+                <input type="Tel" id="Phone" name="Phone" maxlength="11" placeholder="081000000000" pattern="[0-9]{11}">
+                </p>
+                <p>
+                <label for="DOB">Date Of Birth</label><br>
+                <input type="date" id="DOB" name="DOB" required step="1">
+                </p>
+                <p>
+                     <label for="gender">Gender</label> <br>
+                     <select id="gender" name="gender" required>
+                     <option value="">Select Gender</option>
+                     <option value="male">Male</option>
+                     <option value="female">Female</option>
+                     <option value="Other">Other</option>
+                     </select>
+                </p>
+                </fieldset>
+                
+                <fieldset><legend> Comment and Suggestion</legend>
+            
+                <p>
+                    <label for="message">Message</label>
+                    <br>
+                    <textarea id="message" name="message" placeholder="Enter your message here" maxlength="200"></textarea>
+                </p>
+            
+                </fieldset>
+                <p>
+                    <input type="checkbox" id="terms" name="terms" required>
+                    <label for="terms">I agree to the <a href="#" target="_blank"> terms and condition </a></label>
+                </p>       
+                <p>
+                    <button type="submit">Upload</button>
+                    <button type="reset"> Reset </button>
+                </p>
+                
+            </form>
+        </section>
+    </main>
+        <hr>
+    <footer>
+        <p><strong>  <a href="mailto:fuacypher23@gmail.com" target="_blank">Send an email </a> </strong></p>
+        <p> <strong> <a href="#main-title"> Back to top </a> </strong></p>
+        <p><strong> &copy; 2026 Fuwad Busari </strong></p>
+     </footer>
+</body>
+</html>
