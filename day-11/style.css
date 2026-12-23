@@ -1,0 +1,32 @@
+ .heading{
+    color: green !important;
+ }
+
+h1{
+    color: blue;
+ }
+ #title{
+    color: red; 
+ }   
+#title{
+    color: greenyellow;
+}
+ .heading{
+    color: burlywood;
+ }
+ .heading{
+    color: purple;
+ }
+
+ .box{
+    color: chartreuse;
+ }
+ p{
+    color: initial;
+ }
+
+ 
+/* SPECIFICITY */
+ /* element 0,0,1 */
+ /* class 0,1,0 */
+ /* ID 1,0,0 */
