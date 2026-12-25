@@ -17,20 +17,25 @@ body{
     background-image: url(../image/herobackground.jpg);
     background-size: cover;
     background-position: center;
-    color: white;
+
 }
 header{
    background-color: greenyellow;
-    color: white;
+    color: rgb(218, 199, 199);
     padding: 1em;
     font-family: 'Courier New', Courier, monospace;
     text-transform: uppercase;
 }
 
-
+figcaption{
+    font-family: "Courier Prime", Courier, monospace, sans-serif;
+    text-align: center;
+    font-style: italic;
+}
 nav a{
     color: white;
     text-decoration: none;
+    font-weight: 700;
 }
 
 nav li{
@@ -46,8 +51,7 @@ nav ul{
 h1{
     font-family: "Space Grotesk", sans-serif, monospace;
     text-align: center;
-    color: #0f172a;
-    background-color: #5e6b8b;
+    background-color: #c1c6d1;
     color: white;
     padding: 1rem;
 }
