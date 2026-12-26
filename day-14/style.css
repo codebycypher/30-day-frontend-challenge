@@ -1,0 +1,55 @@
+*{
+    box-sizing: border-box;
+}
+
+nav ul{
+    list-style-type: none;
+    text-align: center;
+    color: azure;
+}
+nav li{
+    display: inline-block;
+    margin: 0 20px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-transform:uppercase;
+    font-weight: 600;
+}
+.navbar{
+    background-color: #0b2a6b;
+    width: auto;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.card{
+    border: solid 1px;
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+    margin: 8%;
+}
+.badge{
+    display: inline-block;
+    position: absolute;
+    top: 20px;
+    right: 10px;
+    background-color: #0b2a6b;
+}
+
+a{
+    text-decoration: none;
+    color: white;
+    padding: 10px;
+    border-radius: 10px;
+}
+.back-to-top{
+    background-color: #0b2a6b;
+    display: inline-block;
+    padding: 5px;
+    border-radius: 10px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+}
